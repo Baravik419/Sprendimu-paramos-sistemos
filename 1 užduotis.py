@@ -53,7 +53,7 @@ for n in range (1, 16):
         N_kai_100 = n
         break
 
-print(f"\nKad būtų aptarnauta ne mažiau nei 90% pirkėjų, reikia {N_kai_90} kasininkių")
-print(f"\nKad būtų aptarnauta 100% pirkėjų, reikia {N_kai_100} kasininkių")
+print(f"\nKad būtų aptarnauta ne mažiau nei 90% pirkėjų, reikia {N_kai_90} kasininkių.")
+print(f"\nKad būtų aptarnauta 100% pirkėjų, reikia {N_kai_100} kasininkių.")
 
 
